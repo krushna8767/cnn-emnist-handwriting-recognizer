@@ -5,7 +5,7 @@ A web app built with **Streamlit** and **TensorFlow** that can recognize **handw
 You can draw directly on a digital canvas or upload an image of a handwritten character, and the app will predict which character it is — along with the top 5 most likely predictions.
 
 ---
-👉 **Live Demo:** https://cnnemnistdigit-alphapredictionapp-8pntejasgholap.streamlit.app/
+👉 **Live Demo:** (https://cnn-emnist-handwriting-recognizer-krushna.streamlit.app/)
 
 ---
 
@@ -44,8 +44,6 @@ It provides two easy-to-use input methods:
 ┣ 📄 README.md                    ← Documentation (this file)
 ```
 
----
-
 ## 🧮 How the App Works
 
 ### Model Loading
@@ -76,30 +74,15 @@ It provides two easy-to-use input methods:
 
 ---
 
-## 📊 Example Output
-
-### Example 1 — Drawn Digit
-
--   **Input:** ✍️ Draw “7”
--   **Output:** Predicted Class → 7
--   **Confidence:** 99.4%
-
-### Example 2 — Uploaded Image
-
--   **Input:** 🖼️ Uploaded lowercase “a”
--   **Output:** Predicted Class → a
--   **Top 5 Predictions:** a, o, s, e, c
-
----
-
 ## 👨‍💻 Author
 
-**Tejas Gholap**
+**Krushna Shinde**
 
 AI & Data Science Enthusiast
 
 📍 India
 
 > 💬 "Turning code into creativity — one model at a time."
+
 
 
